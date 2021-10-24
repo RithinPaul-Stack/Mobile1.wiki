@@ -1,6 +1,7 @@
 Welcome to the Mobile1 wiki!
 
 
+In this ICP, An android application with a login window is developed.
 
 ![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.46.27%20PM.png)
 
