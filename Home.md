@@ -1,0 +1,21 @@
+Welcome to the Mobile1 wiki!
+
+
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.46.27%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.48.16%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.48.26%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.48.37%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.49.12%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.49.20%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.53.40%20PM.png)
+
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.55.40%20PM.png)
+
+
