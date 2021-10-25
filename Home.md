@@ -21,16 +21,16 @@ Here, other activity file is being declared in the manifest file
 
 ![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.49.20%20PM.png)
 
-![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.53.40%20PM.png)
+Layout for activity new is implemented
 
-here, layout for activity new page is being created.
+![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.53.40%20PM.png)
 
 ![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.55.40%20PM.png) 
 
-here other.java file is being edited and logout activity functionality is implemented.
+other.java file is being edited and logout activity functionality is implemented
 
 ![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%205.55.48%20PM.png)
-.
+
 here, login with credentials is done
 
 ![](https://github.com/RithinPaul-Stack/Mobile1/blob/main/Screenshots_Mobile1/Screenshot%202021-10-23%20at%206.02.26%20PM.png)
